@@ -9,5 +9,7 @@ This plugin will provide an efficient communications bus between Unreal Engine a
 * Install Unreal Engine 4.22
 * Purchase the VoiceAttack plugin for Unreal Engine on the Epic Marketplace (using the Epic Installer)
 * Clone or download this project: [VoiceAttack Sample Project](https://github.com/corneel/VoiceAttackSampleProject)
+* Right-click the .uproject file in the project and select "Generate Visual Studio Project Files"
+
 
 [[Home]] 
