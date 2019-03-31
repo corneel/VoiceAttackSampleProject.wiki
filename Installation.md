@@ -7,11 +7,12 @@ This plugin will provide an efficient communications bus between Unreal Engine a
 * Set up your Windows 10 Voice Recognition. This article provides information on how to go about it. https://support.microsoft.com/en-us/search?query=train%20voice%20recognition
 * Make sure to train Windows voice recognition to your voice. 
 
+---
 ### VoiceAttack Installation
 * In order for the plugin to work, you have to install a copy of [VoiceAttack](https://voiceattack.com). VoiceAttack is not a free product and you will have to purchase a copy of the software. 
 
-### Unreal Engine Installation
 ---
+### Unreal Engine Installation
 * Download the [Epic Installer](https://www.epicgames.com/store/en-US/download)
 * Install Unreal Engine 4.22
 * Purchase the VoiceAttack plugin for Unreal Engine on the Epic Marketplace (using the Epic Installer)
