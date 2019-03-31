@@ -1,4 +1,4 @@
-![a|30%](https://github.com/corneel/VoiceAttackSampleProject/wiki/images/va_400x400.png)
+![](https://github.com/corneel/VoiceAttackSampleProject/wiki/images/va_400x400.png)
 
 Copyright (c) 2019
 
