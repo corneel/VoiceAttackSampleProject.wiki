@@ -13,5 +13,3 @@ This plugin will provide an efficient communications bus between Unreal Engine a
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/GenerateVSFiles.PNG" 
 alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
-
-[[Home]] 
