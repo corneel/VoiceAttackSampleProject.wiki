@@ -6,6 +6,8 @@ This plugin will provide an efficient communications bus between Unreal Engine a
 * Get a high-quality microphone, preferably a headset with a microphone. 
 * Set up your Windows 10 Voice Recognition. This article provides information on how to go about it. https://support.microsoft.com/en-us/help/17208/windows-10-use-speech-recognition
 * Make sure to train Windows voice recognition to your voice. 
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/WindowsSpeech.PNG" 
+alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
 ---
 ### VoiceAttack Installation
