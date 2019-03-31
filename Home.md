@@ -1,4 +1,6 @@
 ![](https://github.com/corneel/VoiceAttackSampleProject/wiki/images/va_400x400.png)
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/va_400x400.png" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 Copyright (c) 2019
 
