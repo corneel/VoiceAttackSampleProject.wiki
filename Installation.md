@@ -1,5 +1,6 @@
 ## Overview
 This plugin will provide an efficient communications bus between Unreal Engine and VoiceAttack. Please follow all the preparations or your results will not be as good as it can be. 
+
 ---
 
 ### Windows Preparation
