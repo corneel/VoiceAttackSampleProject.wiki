@@ -10,8 +10,7 @@ This plugin will provide an efficient communications bus between Unreal Engine a
 * Purchase the VoiceAttack plugin for Unreal Engine on the Epic Marketplace (using the Epic Installer)
 * Clone or download this project: [VoiceAttack Sample Project](https://github.com/corneel/VoiceAttackSampleProject)
 * Right-click the .uproject file in the project and select "Generate Visual Studio Project Files"
-![](https://github.com/corneel/VoiceAttackSampleProject/wiki/images/GenerateVSFiles.PNG "Generate Visual Studio Project Files")
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/GenerateVSFiles.PNG" 
-alt="IMAGE ALT TEXT HERE" height="180" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" height="600" border="10" /></a>
 
 [[Home]] 
