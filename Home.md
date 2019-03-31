@@ -1,4 +1,4 @@
-<img src="https://media.giphy.com/media/5vYpNvPgtDQRkuR4Xb/giphy.gif" width="1200">
+![](https://github.com/corneel/VoiceAttackSampleProject/wiki/images/va_400x400.png)
 
 Copyright (c) 2019
 
