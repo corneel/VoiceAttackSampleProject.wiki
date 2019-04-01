@@ -8,3 +8,7 @@ The following missions are available in the sample project:
 2. Make sure your microphone is enabled and say, "Attack Enemies". If the voice recognition works, you will see and hear the following in Unreal:
 
 [![Alt text](https://img.youtube.com/vi/71AM1XQokdk/0.jpg)](https://www.youtube.com/watch?v=71AM1XQokdk)
+
+3. Make sure your microphone is enabled and say, "Patrol the Island".
+
+[![Alt text](https://youtu.be/htXqF2V_ong/0.jpg)](https://www.youtube.com/watch?v=htXqF2V_ong)
