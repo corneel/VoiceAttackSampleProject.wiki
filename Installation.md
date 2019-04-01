@@ -11,10 +11,6 @@ This plugin will provide an efficient communications bus between Unreal Engine a
 alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
 ---
-### VoiceAttack Installation
-* In order for the plugin to work, you have to install a copy of [VoiceAttack](https://voiceattack.com). VoiceAttack is not a free product and you will have to purchase a copy of the software. 
-
----
 ### Unreal Engine Installation
 * Download the [Epic Installer](https://www.epicgames.com/store/en-US/download)
 * Install Unreal Engine 4.22
@@ -27,4 +23,14 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
 * Open Visual Studio and compile the project
 * Start the project using the "VoiceAttackSamplePro.uproject" file
+
+---
+### VoiceAttack Installation
+* In order for the plugin to work, you have to install a copy of [VoiceAttack](https://voiceattack.com). VoiceAttack is not a free product and you will have to purchase a copy of the software. 
+* The files that will be needed for the VoiceAttack customization is located in the sample project in the VoiceAttack folder: "\VoiceAttackSamplePro\VoiceAttack\"
+* Start the VoiceAttack product:
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack1.PNG" 
+alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
+
 
