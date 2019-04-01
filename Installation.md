@@ -43,3 +43,17 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack3.PNG" 
 alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
+* Click OK and then on the main screen pick the option to import a profile:
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack4.PNG" 
+alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
+
+* Select the UE4New-Profile file to import:
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack5.PNG" 
+alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
+
+* Switch the profile to the imported profile:
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack6.PNG" 
+alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
