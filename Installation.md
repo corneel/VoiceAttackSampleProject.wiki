@@ -56,4 +56,4 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 * Switch the profile to the imported profile:
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack6.PNG" 
-alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" height="200" border="10" /></a>
