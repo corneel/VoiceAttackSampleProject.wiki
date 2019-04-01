@@ -13,3 +13,10 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/KrakenSettings.PNG" 
 alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
+
+##VoiceAttack works but Unreal Engine is not receiving the messages
+1. Apart from all the other advice on this topic, I would recommend that you download a TCP client like https://packetsender.com/ . Using this tool, you can act as the client (VoiceAttack) or server (Unreal), to debug any issues. 
+2. Chicken or egg aka who starts first? 
+*Your Unreal Engine game must be running before starting VoiceAttack. 
+*As you get more comfortable you could start the Unreal Engine game last but then you have to give the voice instruction to Voice Attack of, "Eva listen". This will cause Voice Attack to rerun the initialization routine it does when starting up.
+3. Things get busy when the Unreal Game is running and Voice Attack is processing. While the TCP connection is lightning fast there is still a few milliseconds delay between Voice Attack requesting or sending information, and Unreal Engine receiving and replying. To avoid race conditions, limit the amount of logging done in both programs. Excessive logging is almost always the issue if things get lethargic.  
