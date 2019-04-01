@@ -19,4 +19,8 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 2. Chicken or egg aka who starts first? 
 * Your Unreal Engine game must be running before starting VoiceAttack. 
 * As you get more comfortable you could start the Unreal Engine game last but then you have to give the voice instruction to Voice Attack of, "Eva listen". This will cause Voice Attack to rerun the initialization routine it does when starting up.
-3. Things get busy when the Unreal Game is running and Voice Attack is processing. While the TCP connection is lightning fast there is still a few milliseconds delay between Voice Attack requesting or sending information, and Unreal Engine receiving and replying. To avoid race conditions, limit the amount of logging done in both programs. Excessive logging is almost always the issue if things get lethargic.  
+3. Things get busy when the Unreal Game is running and Voice Attack is processing. While the TCP connection is lightning fast there is still a few milliseconds delay between Voice Attack requesting or sending information, and Unreal Engine receiving and replying. 
+* To avoid race conditions, limit the amount of logging done in both programs. Excessive logging is almost always the issue if things get lethargic.  
+4. Watch both logs for errors, abends, or any other tragic incident. Error processing will slow both programs down. 
+5. Understand the architecture: Unreal engine can only reply to VoiceAttack. That means if Unreal Engine wants to communicate something, you will have to cash that in some form until the next VoiceAttack request comes through and then send everything you wanted to send to VoiceAttack at once. The VoiceAttack actor in the sample project does that by maintaining a JSON Array that is updated with all messages and then sent at the next reply. 
+
