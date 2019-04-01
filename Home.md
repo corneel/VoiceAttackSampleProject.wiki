@@ -3,8 +3,8 @@
 alt="IMAGE ALT TEXT HERE" border="10" /></a>
 
 _Copyright (c) 2019_
----
 
+---
 ## Overview
 The VoiceAttack plugin for Unreal Engine provides integration between the popular voice recognition software "VoiceAttack", and Unreal Engine. The project of this wiki also contains a sample project that demonstrates the capabilities of the plugin.  
 
