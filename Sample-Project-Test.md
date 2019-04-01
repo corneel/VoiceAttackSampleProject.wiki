@@ -13,7 +13,8 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
 [![Alt text](https://img.youtube.com/vi/ik6WgqbzUi4/0.jpg)](https://www.youtube.com/watch?v=ik6WgqbzUi4)
 
-* Make sure your microphone is enabled and say, "Take us for a ride". If the voice recognition works, you will see and hear the following in Unreal:
+* Make sure your microphone is enabled and say, "Take us for a ride". If the voice recognition works, you will see and hear the following in Unreal (sit back and enjoy the show):
 
 [![Alt text](https://img.youtube.com/vi/5ZfLlu81bUs/0.jpg)](https://www.youtube.com/watch?v=5ZfLlu81bUs)
 
+* Congratulations, your installation of the VoiceAttack plugin was successful. If things did not quite work out - please see the [[Trouble Shooting]] page for help. 
