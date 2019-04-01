@@ -57,3 +57,6 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack6.PNG" 
 alt="IMAGE ALT TEXT HERE" height="200" border="10" /></a>
+
+* Close VoiceAttack for now
+* Proceed to the [[Sample Project Test]] page
