@@ -33,4 +33,13 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack1.PNG" 
 alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
+* Click the settings icon (spanner symbol) in the bottom right. Next, select the "System/Advanced" tab:
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack2.PNG" 
+alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
+
+* Click the import settings button and choose the VoiceAttackSettings file in the "\VoiceAttackSamplePro\VoiceAttack\" folder in the sample project. 
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack3.PNG" 
+alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
