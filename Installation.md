@@ -28,6 +28,14 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 ### VoiceAttack Installation
 * In order for the plugin to work, you have to install a copy of [VoiceAttack](https://voiceattack.com). VoiceAttack is not a free product and you will have to purchase a copy of the software. 
 * The files that will be needed for the VoiceAttack customization is located in the sample project in the VoiceAttack folder: "\VoiceAttackSamplePro\VoiceAttack\"
+* Location the VoiceAttack product files where it has been installed - typically it is at "C:\Program Files (x86)\VoiceAttack"
+* If it does not yet exist - create a folder in this location called "Apps". 
+* Navigate into the "Apps" folder and create a folder called, "VAAugEntPlugin".
+* Select the folder you just created. Your path in Windows Explorer should now look something like this:
+"C:\Program Files (x86)\VoiceAttack\Apps\VAAugEntPlugin"
+* Open another explorer window and go to the VoiceAttack Sample Project "VoiceAttack" folder. There you will find a dll called: "VAAugEntPlugin.dll".
+* Copy the dll to the "C:\Program Files (x86)\VoiceAttack\Apps\VAAugEntPlugin" folder.
+
 * Start the VoiceAttack product:
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack1.PNG" 
