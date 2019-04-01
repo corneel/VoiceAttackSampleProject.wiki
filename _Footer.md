@@ -1,1 +1,1 @@
-[[Home]] - [[Installation]]
+[[Home]] - [[Installation]] - [[Sample Project Test]] - [[Trouble Shooting]]
