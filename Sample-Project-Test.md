@@ -11,6 +11,4 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 * Once the game is running, make sure your microphone and defaults speakers are enabled in Windows.
 * Start VoiceAttack. You should see and hear the following initialization:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=https://youtu.be/ik6WgqbzUi4
-" target="_blank"><img src="http://img.youtube.com/vi/https://youtu.be/ik6WgqbzUi4/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/https://youtu.be/ik6WgqbzUi4/0.jpg)](http://www.youtube.com/watch?v=https://youtu.be/ik6WgqbzUi4)
