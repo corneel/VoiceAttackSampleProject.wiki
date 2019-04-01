@@ -56,7 +56,7 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack4.PNG" 
 alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 
-* Select the UE4New-Profile file to import:
+* In the "\VoiceAttackSamplePro\VoiceAttack" directory, select the UE4New-Profile file to import:
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttack5.PNG" 
 alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
