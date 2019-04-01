@@ -2,7 +2,7 @@
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttackBanner.png" 
 alt="IMAGE ALT TEXT HERE" border="10" /></a>
 
-*_Copyright (c) 2019_*
+_Copyright (c) 2019_
 ---
 
 ## Overview
