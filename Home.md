@@ -1,5 +1,5 @@
 ## VoiceAttack Plugin for Unreal Engine
-<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/va_400x400.png" 
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttackBanner.png" 
 alt="IMAGE ALT TEXT HERE" width="180" height="180" border="10" /></a>
 
 *Copyright (c) 2019*
