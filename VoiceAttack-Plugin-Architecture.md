@@ -1,7 +1,7 @@
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VA.jpg" 
 alt="IMAGE ALT TEXT HERE" height="400" border="10" />
 
-1. The default address that the VoiceAttack plugin will listen on is 127.0.0.1 port 8080. This can be changed in the Blueprint of the ServerControlBP object that is added into the default map. 
+1. The default address that the VoiceAttack plugin will listen on is 127.0.0.1 port 8080. This can be changed in the configuration of the ServerControlBP object in the scene. You also need to set the value of the guest actor as can be seen in this image:
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/TCPConfig.PNG" 
 alt="IMAGE ALT TEXT HERE" height="200" border="10" />
