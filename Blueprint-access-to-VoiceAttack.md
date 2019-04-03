@@ -32,3 +32,55 @@ The following node shows the typical commands that VoiceAttack will send:
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VACommands.PNG" 
 alt="IMAGE ALT TEXT HERE" border="10" /></a> 
 
+The following image shows what the VoiceAttack HeartBeat looks like:
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/SampleVAJSONMessage.PNG" 
+alt="IMAGE ALT TEXT HERE" border="10" /></a> 
+
+Once you have processed the command you can send the reply using the SendMessage node as shown in the TCPWrite event in the VoiceAttack actor. 
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/TCPWrite.PNG" 
+alt="IMAGE ALT TEXT HERE" border="10" /></a>
+
+The reply also needs to be in JSON format and the schema that the VoiceAttack plugin use is similar than the VoiceAttack schema. The following image shows a partial JSON message from Unreal to VoiceAttack. All messages must include an element called "UECommand" as well as an element called "UEText".
+
+<img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/SampleUEJSONMessage.PNG" 
+alt="IMAGE ALT TEXT HERE" border="10" /></a> 
+
+By using this kind of schema, the types of messages that are exchanged using the VoiceAttack plugin can be extended without any changes to the plugin code. 
+
+On the VoiceAttack side the C# module will parse out the elements and give control to a VoiceAttack command called "UEWorker". The code of this command is shown below.
+
+`Write [Blue] 'UEWorker: Received from UE:' to log`
+`Write [Blue] 'UECommand: {TXT:UECommand}' to log`
+`Write [Blue] 'UEText: {TXT:UEText}' to log`
+`Write [Black] 'UECourse: {TXT:UECourse}' to log`
+`Write [Black] 'UESpeed: {TXT:UESpeed}' to log`
+`Write [Black] 'UEElevation: {TXT:UEElevation}' to log`
+`-------------------------------------------------------------------------------------------------------------------`
+`Begin Text Compare : [{TXT:UECommand}] Equals 'HeartBeat'`
+    `Write [Blue] 'HeartBeat received from UE' to log`
+    `Execute command, 'Heartbeat'`
+    `Exit Command`
+`End Condition`
+`-------------------------------------------------------------------------------------------------------------------`
+`Begin Text Compare : [{TXT:UECommand}] Equals 'Say it'`
+    `Write [Blue] 'About to call "Say it" with text: {TXT:UEText}' to log`
+    `Set Text [UEMessage] to [UEText]`
+    `Execute command, 'Say it' (and wait until it completes)`
+    `Exit Command`
+`End Condition`
+`-------------------------------------------------------------------------------------------------------------------`
+`Begin Text Compare : [{TXT:UECommand}] Equals 'Stop processing'`
+    `Write [Blue] 'About to call "Say it" with text: {TXT:UEText}' to log`
+    `Set Text [UEMessage] to [UEText]`
+    `Execute command, 'Stop processing' (and wait until it completes)`
+    `Exit Command`
+`End Condition`
+`-------------------------------------------------------------------------------------------------------------------`
+`Begin Text Compare : [{TXT:UECommand}] Equals 'MissionDetail'`
+    `Write [Blue] 'Mission Name: {TXT:UEText}' to log`
+    `Exit Command`
+`End Condition`
+`-------------------------------------------------------------------------------------------------------------------`
+`Write [Red] 'UEWorker: No suitable command found' to log`
