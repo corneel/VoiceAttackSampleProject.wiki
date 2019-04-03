@@ -4,8 +4,8 @@ When you decide to control a game remotely, like we endeavor to do the VoiceAtta
 1. Calculate a course:
 If you have waypoints in a mission like the Sample Project provides in the form of Unreal splines, then you have to figure out how to use a 0-to-360-degree system inside Unreal Engine that works with a -180-to-180-degree system. The following formula will calculate the course that must be set using the current (2D) location, and another set of X and Y values. 
 
-    double RealCourse = (float)((Math.Atan2((Y2 - y1), (X2 - x1)) / Math.PI) * 180f);
-    if (RealCourse < 0) RealCourse += 360f;
+        double RealCourse = (float)((Math.Atan2((Y2 - y1), (X2 - x1)) / Math.PI) * 180f);
+        if (RealCourse < 0) RealCourse += 360f;
 
 When you send that direction to Unreal Engine you will have to convert back to its system. Have a look at the "Autopilot Adjust Direction" function in the Flying_BP_Ship actor in the sample project. 
 
