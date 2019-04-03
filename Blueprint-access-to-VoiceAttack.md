@@ -17,7 +17,7 @@ Once you receive the message you need to parse out the values using the provided
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/ProcessVACommand.PNG" 
 alt="IMAGE ALT TEXT HERE" border="10" /></a> 
 
-Messages will always end with <EOF> and needs to be stripped off. After that, use the VoiceAttackParseMultiple node to parse the message:
+Messages will always end with `<EOF>` and needs to be stripped off. After that, use the VoiceAttackParseMultiple node to parse the message:
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/VoiceAttackParseMultiple.PNG" 
 alt="IMAGE ALT TEXT HERE" border="10" /></a> 
