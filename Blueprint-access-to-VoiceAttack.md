@@ -51,7 +51,7 @@ By using this kind of schema, the types of messages that are exchanged using the
 
 On the VoiceAttack side the C# module will parse out the elements and give control to a VoiceAttack command called "UEWorker". The code of this command is shown below.
 
-`Write [Blue] 'UEWorker: Received from UE:' to log
+``` Write [Blue] 'UEWorker: Received from UE:' to log
 Write [Blue] 'UECommand: {TXT:UECommand}' to log
 Write [Blue] 'UEText: {TXT:UEText}' to log
 Write [Black] 'UECourse: {TXT:UECourse}' to log
@@ -83,4 +83,5 @@ Begin Text Compare : [{TXT:UECommand}] Equals 'MissionDetail'
     Exit Command
 End Condition
 -------------------------------------------------------------------------------------------------------------------
-Write [Red] 'UEWorker: No suitable command found' to log`
+Write [Red] 'UEWorker: No suitable command found' to log ```
+
