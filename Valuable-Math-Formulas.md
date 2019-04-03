@@ -12,7 +12,8 @@ When you send that direction to Unreal Engine you will have to convert back to i
 2. Calculate distance in three-dimensional space:
 When you have to decide which enemy is closest, you have two sets of 3D vectors. This formula will calculate the distance between those two points. 
 
-       double Distance = Math.Sqrt(Math.Pow((x2 - x1), 2) + Math.Pow((y2 - y1), 2) + Math.Pow((z2 - z1), 2));
+       double Distance = Math.Sqrt(Math.Pow((x2 - x1), 2) 
+          + Math.Pow((y2 - y1), 2) + Math.Pow((z2 - z1), 2));
 
 Remember, if you get stuck, there are lots of resources on the web - including [Wolfram Alpha](https://www.wolframalpha.com/) - a superb math engine that also shows the steps (formula) of solving a problem. 
 
