@@ -51,36 +51,36 @@ By using this kind of schema, the types of messages that are exchanged using the
 
 On the VoiceAttack side the C# module will parse out the elements and give control to a VoiceAttack command called "UEWorker". The code of this command is shown below.
 
-`Write [Blue] 'UEWorker: Received from UE:' to log`
-`Write [Blue] 'UECommand: {TXT:UECommand}' to log`
-`Write [Blue] 'UEText: {TXT:UEText}' to log`
-`Write [Black] 'UECourse: {TXT:UECourse}' to log`
-`Write [Black] 'UESpeed: {TXT:UESpeed}' to log`
-`Write [Black] 'UEElevation: {TXT:UEElevation}' to log`
-`-------------------------------------------------------------------------------------------------------------------`
-`Begin Text Compare : [{TXT:UECommand}] Equals 'HeartBeat'`
-    `Write [Blue] 'HeartBeat received from UE' to log`
-    `Execute command, 'Heartbeat'`
-    `Exit Command`
-`End Condition`
-`-------------------------------------------------------------------------------------------------------------------`
-`Begin Text Compare : [{TXT:UECommand}] Equals 'Say it'`
-    `Write [Blue] 'About to call "Say it" with text: {TXT:UEText}' to log`
-    `Set Text [UEMessage] to [UEText]`
-    `Execute command, 'Say it' (and wait until it completes)`
-    `Exit Command`
-`End Condition`
-`-------------------------------------------------------------------------------------------------------------------`
-`Begin Text Compare : [{TXT:UECommand}] Equals 'Stop processing'`
-    `Write [Blue] 'About to call "Say it" with text: {TXT:UEText}' to log`
-    `Set Text [UEMessage] to [UEText]`
-    `Execute command, 'Stop processing' (and wait until it completes)`
-    `Exit Command`
-`End Condition`
-`-------------------------------------------------------------------------------------------------------------------`
-`Begin Text Compare : [{TXT:UECommand}] Equals 'MissionDetail'`
-    `Write [Blue] 'Mission Name: {TXT:UEText}' to log`
-    `Exit Command`
-`End Condition`
-`-------------------------------------------------------------------------------------------------------------------`
-`Write [Red] 'UEWorker: No suitable command found' to log`
+`Write [Blue] 'UEWorker: Received from UE:' to log
+Write [Blue] 'UECommand: {TXT:UECommand}' to log
+Write [Blue] 'UEText: {TXT:UEText}' to log
+Write [Black] 'UECourse: {TXT:UECourse}' to log
+Write [Black] 'UESpeed: {TXT:UESpeed}' to log
+Write [Black] 'UEElevation: {TXT:UEElevation}' to log
+-------------------------------------------------------------------------------------------------------------------
+Begin Text Compare : [{TXT:UECommand}] Equals 'HeartBeat'
+    Write [Blue] 'HeartBeat received from UE' to log
+    Execute command, 'Heartbeat'
+    Exit Command
+End Condition
+-------------------------------------------------------------------------------------------------------------------
+Begin Text Compare : [{TXT:UECommand}] Equals 'Say it'
+    Write [Blue] 'About to call "Say it" with text: {TXT:UEText}' to log
+    Set Text [UEMessage] to [UEText]
+    Execute command, 'Say it' (and wait until it completes)
+    Exit Command
+End Condition
+-------------------------------------------------------------------------------------------------------------------
+Begin Text Compare : [{TXT:UECommand}] Equals 'Stop processing'
+    Write [Blue] 'About to call "Say it" with text: {TXT:UEText}' to log
+    Set Text [UEMessage] to [UEText]
+    Execute command, 'Stop processing' (and wait until it completes)
+    Exit Command
+End Condition
+-------------------------------------------------------------------------------------------------------------------
+Begin Text Compare : [{TXT:UECommand}] Equals 'MissionDetail'
+    Write [Blue] 'Mission Name: {TXT:UEText}' to log
+    Exit Command
+End Condition
+-------------------------------------------------------------------------------------------------------------------
+Write [Red] 'UEWorker: No suitable command found' to log`
