@@ -85,3 +85,7 @@ End Condition
 -------------------------------------------------------------------------------------------------------------------
 Write [Red] 'UEWorker: No suitable command found' to log ```
 
+As can be seen from the logic above - any new command you plan to send to VoiceAttack simply needs to be added to this command. The C# module could have called the commands directly, but using this intermediate command gives an extra level of control to redirect any commands depending on variable values, etc. 
+
+## Final thoughts
+That is it! A JSON schema designed to be highly extendable will allow you to use VoiceAttack with any game. Please have a look at the [[Valuable Math Formulas]] page to see how you could perform your own calculations if you choose to do so. But remember, with the combination of the VoiceAttack plugin and the C# module, these formulas have already been baked into the product. 
