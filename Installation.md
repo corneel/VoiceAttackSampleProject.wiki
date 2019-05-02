@@ -15,7 +15,8 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 * Download the [Epic Installer](https://www.epicgames.com/store/en-US/download)
 * Install Unreal Engine 4.22
 * Purchase the VoiceAttack plugin for Unreal Engine on the Epic Marketplace (using the Epic Installer)
-* Clone this project: [VoiceAttack Sample Project](https://github.com/corneel/VoiceAttackSampleProject) 
+* Clone this project: [VoiceAttack Sample Project](https://github.com/corneel/VoiceAttackSampleProject) or...
+* Download this zip file: [VoiceAttackSamplePro.zip](https://github.com/corneel/VoiceAttackSampleProject/blob/V4.22.0/VoiceAttackSamplePro.zip?raw=true)
 * Right-click the .uproject file in the project and select "Generate Visual Studio Project Files"
 
 <img src="https://github.com/corneel/VoiceAttackSampleProject/wiki/images/GenerateVSFiles.PNG" 
