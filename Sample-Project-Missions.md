@@ -1,6 +1,8 @@
 The following missions are available in the sample project:
 
-1. Showcase video: [![Alt text](https://img.youtube.com/vi/t1yYPidChPU/0.jpg)](https://www.youtube.com/watch?v=t1yYPidChPU)
+1. Showcase video: 
+
+[![Alt text](https://img.youtube.com/vi/t1yYPidChPU/0.jpg)](https://www.youtube.com/watch?v=t1yYPidChPU)
 
 1. Make sure your microphone is enabled and say, "Take us for a ride". If the voice recognition works, you will see and hear the following in Unreal (click image then sit back and enjoy the show):
 
