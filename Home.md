@@ -14,6 +14,10 @@ The VoiceAttack plugin for Unreal Engine provides integration between the popula
 * Provides an actor in Unreal Engine that handles the communication.
 * Provides blueprint accessible wrapping of the C++ functions that access VoiceAttack.
 
+## Showcase video
+https://www.youtube.com/watch?v=t1yYPidChPU
+
+
 
 
  
