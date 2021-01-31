@@ -13,7 +13,7 @@ alt="IMAGE ALT TEXT HERE" height="400" border="10" /></a>
 ---
 ### Unreal Engine Installation
 * Download the [Epic Installer](https://www.epicgames.com/store/en-US/download)
-* Install Unreal Engine 4.22
+* Install Unreal Engine 4.26
 * Purchase the VoiceAttack plugin for Unreal Engine on the Epic Marketplace (using the Epic Installer)
 * Clone this project: [VoiceAttack Sample Project](https://github.com/corneel/VoiceAttackSampleProject) or...
 * Download this zip file: [VoiceAttackSamplePro.zip](https://github.com/corneel/VoiceAttackSampleProject/blob/V4.22.0/VoiceAttackSamplePro.zip?raw=true)
